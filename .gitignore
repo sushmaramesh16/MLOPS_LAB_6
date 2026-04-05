@@ -1,0 +1,4 @@
+lab6_env/
+kt_dir/
+__pycache__/
+*.keras
